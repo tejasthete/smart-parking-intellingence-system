@@ -187,11 +187,10 @@ The next step is to inspect the supplied data splits and prepare the image data 
 
 ## Author
 
-**Your Name**
+**Tejas Thete**
 
-GitHub: https://github.com/YOUR-USERNAME
 
-LinkedIn: YOUR-LINKEDIN-PROFILE
+LinkedIn: www.linkedin.com/in/tejas-thete-dnyandeo
 
 ---
 
